@@ -6,6 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:   
       - name: Say hello
-        uses: HB021/handsontraining/hello-world-docker-action@v1
+        uses: HB021/handsonwhiletraining/hello-world-docker-action@v1
         with:
           who-to-greet: '@HB021'
